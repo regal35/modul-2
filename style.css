@@ -1,0 +1,106 @@
+/* Reset dasar agar ukuran padding dan border tidak menambah lebar elemen */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #f4d04e; /* Yellow */
+  font-family: "Figtree", Arial, sans-serif;
+  color: #111111; /* Gray-950 */
+  padding: 80px 16px;
+}
+
+/* Card Utama */
+.card {
+  width: 384px;
+  max-width: 100%;
+  margin: 0 auto; /* Menengahkan card secara horizontal */
+  background-color: #ffffff; /* White */
+  border: 1px solid #111111; /* Gray-950 */
+  border-radius: 20px;
+  padding: 24px; /* Spacing 300 */
+  box-shadow: 8px 8px 0px #111111; /* Efek bayangan hitam tegas sesuai desain */
+}
+
+/* Gambar Ilustrasi Atas */
+.card-image {
+  display: block;
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  margin-bottom: 24px; /* Spacing 300 */
+}
+
+/* Konten Card */
+.card-content {
+  margin-bottom: 24px; /* Spacing 300 */
+}
+
+/* Badge Kategori ("Learning") */
+.badge {
+  display: inline-block;
+  background-color: #f4d04e; /* Yellow */
+  color: #111111; /* Gray-950 */
+  font-size: 14px; /* Text Preset 3 Bold */
+  font-weight: 800; /* Extra Bold */
+  padding: 4px 12px; /* Spacing 50 vertikal, Spacing 150 horizontal */
+  border-radius: 4px;
+  margin-bottom: 12px; /* Spacing 150 */
+}
+
+/* Tanggal Terbit */
+.publish-date {
+  font-size: 14px; /* Text Preset 3 */
+  font-weight: 500; /* Medium */
+  color: #111111; /* Gray-950 */
+  margin-bottom: 12px; /* Spacing 150 */
+}
+
+/* Judul Card */
+.card-title {
+  font-size: 24px; /* Text Preset 1 */
+  font-weight: 800; /* Extra Bold */
+  line-height: 1.5;
+  margin-bottom: 12px; /* Spacing 150 */
+}
+
+.card-link {
+  text-decoration: none;
+  color: #111111; /* Gray-950 */
+  transition: color 0.2s ease;
+}
+
+.card-link:hover {
+  color: #f4d04e; /* Berubah kuning saat kursor diarahkan (active state) */
+}
+
+/* Deskripsi Card */
+.card-description {
+  font-size: 16px; /* Text Preset 2 */
+  font-weight: 500; /* Medium */
+  color: #6b6b6b; /* Gray-500 */
+  line-height: 1.5;
+}
+
+/* Bagian Author (Bawah) */
+.card-author {
+  display: flex;
+  align-items: center;
+  gap: 12px; /* Spacing 150 */
+}
+
+.author-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+.author-name {
+  font-size: 14px; /* Text Preset 3 Bold */
+  font-weight: 800; /* Extra Bold */
+  color: #111111; /* Gray-950 */
+}

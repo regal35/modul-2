@@ -1,0 +1,15 @@
+#box-01{
+    border: 10px solid rgb(255, 25, 0);
+    width: 100px;
+    height: 100px;
+}
+
+#box-02{
+    /* margin-top: 10px; 
+    margin-left: 25px; */
+    /* margin: 10px 0px 0px 25px; */
+    /* margin: 10px 25px; */
+    margin: 250px; 
+    padding-top: 100px;
+    padding-left: 300px;
+}

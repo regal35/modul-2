@@ -1,28 +1,21 @@
-/* Reset dasar agar ukuran elemen konsisten */
-* {
-  box-sizing: border-box;
-  margin: 0;
-  padding: 0;
-}
-
 body {
-  background-color: #f2eae2; /* Cream lembut */
+  background-color: #f2eae2; 
   font-family: "Montserrat", sans-serif;
-  color: #6c7289; /* Abu-abu teks deskripsi */
+  color: #6c7289; 
   min-height: 100vh;
   display: flex;
   justify-content: center;
   align-items: center;
-  padding: 28px 16px; /* Jarak aman di semua layar HP */
+  padding: 28px 16px; 
 }
 
-/* Container Card - Responsif untuk semua ukuran HP */
+/* Container Card */
 .product-card {
   width: 100%;
-  max-width: 343px; /* Ukuran standar tampilan mobile */
+  max-width: 343px; /*ukuran hp*/
   background-color: #ffffff;
   border-radius: 10px;
-  overflow: hidden; /* Agar sudut atas gambar ikut melengkung */
+  overflow: hidden;
 }
 
 /* Gambar Produk */
@@ -54,7 +47,7 @@ body {
   font-size: 32px;
   font-weight: 700;
   line-height: 1;
-  color: #1c232b; /* Hitam pekat kebiruan */
+  color: #1c232b; 
   margin-bottom: 16px;
 }
 
@@ -74,15 +67,15 @@ body {
   margin-bottom: 20px;
 }
 
-/* Harga Utama ($149.99) */
+/* Harga diskon ($149.99) */
 .current-price {
   font-family: "Fraunces", serif;
   font-size: 32px;
   font-weight: 700;
-  color: #3d8168; /* Hijau tua */
+  color: #3d8168; 
 }
 
-/* Harga Coret ($169.99) */
+/* Harga asli ($169.99) */
 .original-price {
   font-size: 13px;
   font-weight: 500;
@@ -110,5 +103,5 @@ body {
 
 .btn-cart:hover,
 .btn-cart:active {
-  background-color: #1a4032; /* Hijau lebih gelap saat ditekan di HP */
+  background-color: #1a4032; 
 }
